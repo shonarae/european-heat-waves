@@ -10,12 +10,11 @@ Case study for the course **Climatology III** (University of Bern, HS 2026).
 
 This repository contains the R script and figures used for our poster on the European heat summers of **1807** and **1811**. Using the monthly paleo-reanalysis **ModE-RA**, we investigate:
 
-1. **How exceptional** were the summers of 1807 and 1811 across Europe?
-2. **Which atmospheric circulation** (highs, lows, blocking) was associated with them?
-3. Was the heat preceded by a **dry spring**?
-4. How does the organisation of the circulation in **summer** differ from **winter**?
+1. **Which atmospheric circulation** (highs, lows, blocking) was associated with them?
+2. Was the heat preceded by a **dry spring**?
+3. How does the organisation of the circulation in **summer** differ from **winter**?
 
-Note: ModE-RA is monthly, so the analysis shows **hot summers and months**, not individual heatwave episodes lasting a few days.
+Disclaimer: ModE-RA is monthly, so the analysis shows hot summers and months, not individual heatwave episodes lasting a few days.
 
 ---
 
@@ -24,7 +23,7 @@ Note: ModE-RA is monthly, so the analysis shows **hot summers and months**, not 
 ```
 .
 ├── README.md                     # this file
-├── heatwaves_poster_english.R    # full analysis script (reading, statistics, figures)
+├── heatwaves_finalscript.R       # analysis script (reading, statistics, figures)
 ├── figures/                      # PNG figures produced by the script
 └── european heatwaves/           # ModE-RA input data (NOT included, see below)
 ```
@@ -33,7 +32,7 @@ Note: ModE-RA is monthly, so the analysis shows **hot summers and months**, not 
 
 ## Data
 
-We use the **ModE-RA ensemble mean** (Valler et al., 2024), a global monthly paleo-reanalysis covering 1421–2008. The following files are required and must be placed in the folder `european heatwaves/`:
+We use the **ModE-RA ensemble mean**, a global monthly paleo-reanalysis covering 1421–2008. The following files are required and must be placed in the folder `european heatwaves/`:
 
 | Variable | File |
 |---|---|
