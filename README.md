@@ -32,7 +32,7 @@ Disclaimer: ModE-RA is monthly, so the analysis shows hot summers and months, no
 
 ## Data
 
-We use the **ModE-RA ensemble mean**, a global monthly paleo-reanalysis covering 1421–2008. The following files are required and must be placed in the folder `european heatwaves/`:
+We use the **ModE-RA ensemble mean**, a global monthly paleo-reanalysis covering 1421–2008. The following files are required
 
 | Variable | File |
 |---|---|
@@ -41,7 +41,7 @@ We use the **ModE-RA ensemble mean**, a global monthly paleo-reanalysis covering
 | Sea-level pressure | `ModE-RA_ensmean_slp_abs_1420-2009nc.sec` |
 | Total precipitation | `ModE-RA_ensmean_totprec_abs_1420-2009nc.sec` |
 
-The data files are **not included** in this repository because of their size. They were provided in the course and are available from the ModE-RA project (https://mode-ra.unibe.ch).
+The data files are **not included** in this repository because of their size. They were provided in the course.
 
 ---
 
