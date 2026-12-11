@@ -135,16 +135,10 @@ All important settings are defined at the top of the script and can be changed t
 - **Ensemble mean:** averaging over 20 members damps extremes, so the true anomalies were probably larger.
 - **Reference period 1806–1835** falls largely in a volcanically cool phase (1809 eruption, Tambora 1815, Dalton Minimum). Anomalies may therefore be somewhat overestimated. Ranks and regression do not depend on this choice.
 - **Z500:** no upper-air observations were assimilated in ModE-RA, so Z500 is derived from surface observations via model covariances. It also partly reflects the warming of the air column.
-- **Precipitation:** reconstruction skill varies regionally and depends on where precipitation data were assimilated.
 - **Statistics:** regression, correlation and PCA show associations, not causation. Two events are too few to test drivers statistically.
-- **PCA:** may be affected by the changing observation network around 1781 and by the outlier year 1783 (Laki eruption).
-
 ---
 
-## References
+## Disclaimer
 
-- Brönnimann, S. (2025). Lecture slides, Climatology III, Week 10: *The past 350 years*. University of Bern.
-- Brönnimann, S., et al. (2019). Last phase of the Little Ice Age forced by volcanic eruptions. *Nature Geoscience*, 12, 650–656.
-- Cassou, C., Terray, L., & Phillips, A. S. (2005). Tropical Atlantic influence on European heat waves. *Journal of Climate*, 18, 2805–2811.
-- Stucki, P., et al. (2026). *Climate of the Past*, 22, 517–540.
-- Valler, V., Franke, J., Brugnara, Y., et al. (2024). ModE-RA: a global monthly paleo-reanalysis of the modern era 1421 to 2008. *Scientific Data*, 11, 36. https://doi.org/10.1038/s41597-023-02733-8
+- This README was created with the help of Artificial Intelligence
+- AI was used to improve code snippets and slim down the script
