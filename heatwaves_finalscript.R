@@ -20,7 +20,7 @@
 library(ncdf4)
 library(maps)
 
-setwd("~/Universität Bern/HS2026/Climatology III")
+setwd() # set your working directory here
 
 ### files
 file.temp <- "european heatwaves/ModE-RA_ensmean_temp2_abs_1420-2009nc.sec"
